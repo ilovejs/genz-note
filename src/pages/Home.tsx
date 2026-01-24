@@ -1,6 +1,7 @@
 import React from 'react';
-import { IonContent, IonPage, IonFab, IonFabButton, IonIcon } from '@ionic/react';
-import { add, ellipsisVertical } from 'ionicons/icons';
+import { IonContent, IonPage, IonFab, IonFabButton, IonFabList, IonIcon } from '@ionic/react';
+import { add, ellipsisVertical, cloudUpload } from 'ionicons/icons';
+import { useHistory } from 'react-router-dom';
 import { Sidebar } from '../components/Sidebar';
 import { DashboardHeader } from '../features/dashboard/DashboardHeader';
 import { SearchInput } from '../features/dashboard/SearchInput';
@@ -10,6 +11,7 @@ import { LearningFeed } from '../features/dashboard/LearningFeed';
 import { MochiMascot } from '../components/MochiMascot';
 
 const Home: React.FC = () => {
+    const history = useHistory();
     const [isSidebarOpen, setIsSidebarOpen] = React.useState(false);
     const [touchStart, setTouchStart] = React.useState<number | null>(null);
     const [touchEnd, setTouchEnd] = React.useState<number | null>(null);
@@ -120,6 +122,23 @@ const Home: React.FC = () => {
                         >
                             <IonIcon icon={add} style={{ fontSize: '32px' }} />
                         </IonFabButton>
+                        <IonFabList side="top">
+                            <IonFabButton
+                                onClick={() => history.push('/import-notes')}
+                                data-desc="Import"
+                                style={{
+                                    '--background': 'var(--neo-blue)',
+                                    '--color': 'white',
+                                    '--border-radius': '12px',
+                                    '--box-shadow': 'none',
+                                    border: '3px solid black',
+                                    boxShadow: '3px 3px 0px 0px black',
+                                    marginBottom: '16px'
+                                }}
+                            >
+                                <IonIcon icon={cloudUpload} />
+                            </IonFabButton>
+                        </IonFabList>
                     </IonFab>
 
                     {/* Mascot */}
