@@ -1,0 +1,9 @@
+/* Global Ionic Overrides for Brutalism */
+:root {
+    /* Font */
+    --ion-font-family: 'Space Grotesk', sans-serif;
+
+    /* Disable default Ionic roundness where possible/needed via global variables, 
+     though mostly we will override with utility classes */
+    --ion-border-radius: 0px;
+}

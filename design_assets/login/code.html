@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Neo-Brutalist Gen Z Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "off-white": "#F0F0F0",
+                        "hot-pink": "#FF007A",
+                        "electric-blue": "#2E5BFF",
+                        "vibrant-yellow": "#FFE600",
+                    },
+                    fontFamily: {
+                        "brutal": ["Archivo Black", "sans-serif"],
+                        "grotesk": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderWidth: {
+                        '3': '3px',
+                    },
+                    boxShadow: {
+                        'brutal': '4px 4px 0px 0px rgba(0,0,0,1)',
+                        'brutal-lg': '8px 8px 0px 0px rgba(0,0,0,1)',
+                    }
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer utilities {
+            .text-outline {
+                -webkit-text-stroke: 1.5px black;
+            }
+            .brutal-card {
+                @apply bg-white border-3 border-black shadow-brutal;
+            }
+            .brutal-btn {
+                @apply border-3 border-black shadow-brutal active:translate-x-[2px] active:translate-y-[2px] active:shadow-none transition-all;
+            }
+        }
+        body {
+            background-color: #F0F0F0;
+            font-family: 'Space Grotesk', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-off-white min-h-screen flex flex-col text-black antialiased">
+<header class="flex items-center p-6 justify-between relative z-10">
+<button class="w-12 h-12 brutal-btn bg-white flex items-center justify-center">
+<span class="material-symbols-outlined font-black">arrow_back</span>
+</button>
+<div class="w-12"></div>
+</header>
+<main class="flex-1 flex flex-col items-center px-6 max-w-[480px] mx-auto w-full pb-10">
+<div class="py-8">
+<div class="relative w-24 h-24 flex items-center justify-center">
+<div class="absolute inset-0 bg-vibrant-yellow border-3 border-black" style="clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);"></div>
+<span class="material-symbols-outlined relative z-10 text-4xl font-black">bolt</span>
+</div>
+</div>
+<div class="text-center mb-10">
+<h1 class="font-brutal text-4xl uppercase leading-none tracking-tight text-black mb-2">
+            vibe check: let’s take notes
+        </h1>
+<p class="font-grotesk font-bold text-lg lowercase tracking-tight">
+            your digital brain but with aesthetic
+        </p>
+</div>
+<div class="w-full space-y-6">
+<div class="flex flex-col w-full">
+<label class="font-brutal text-sm mb-2 uppercase tracking-tight">YOUR EMAIL BESTIE</label>
+<input class="w-full h-16 px-4 brutal-card text-lg font-bold placeholder:text-gray-400 focus:outline-none focus:ring-0" placeholder="you@vibe.com" type="email"/>
+</div>
+<div class="flex flex-col w-full">
+<label class="font-brutal text-sm mb-2 uppercase tracking-tight">TOP SECRET PASS</label>
+<div class="relative">
+<input class="w-full h-16 px-4 brutal-card text-lg font-bold placeholder:text-gray-400 focus:outline-none focus:ring-0" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<button class="w-full h-20 brutal-btn bg-hot-pink flex items-center justify-center mt-4">
+<span class="text-white font-brutal text-3xl tracking-tighter">LFG 🚀</span>
+</button>
+</div>
+<div class="flex items-center w-full my-10">
+<div class="flex-1 h-1 bg-black"></div>
+<p class="font-brutal text-xs uppercase px-4 whitespace-nowrap">pull up with</p>
+<div class="flex-1 h-1 bg-black"></div>
+</div>
+<div class="w-full flex gap-4">
+<button class="flex-1 h-16 brutal-btn bg-vibrant-yellow flex items-center justify-center">
+<img alt="Google" class="w-8 h-8" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvNuC2MRDtRW0fjnqDY-yNfA0DdS2yX1Ff9lq6LA70oR2bhRhJGpS__WmLvj57ZHCHNRywxZ5Q1qkHnYRAATpKVWL14g0LTjpIGzV2s6cs8lugDKJw0pG6JrGnbbYeTnz7Jkrtk9ocdDHRX1LlpX_Zw8Gpxe9cFpDfKr1JnYS07tWLQpidLVKWwISUTjxhu_Y1WaDp5DrUlvVeMPajA-hOkrgMTEMrMRMJ31Xj6x0yxyEmiVMz92n5cikCTEFouSac1Zxc27YYYwc"/>
+</button>
+<button class="flex-1 h-16 brutal-btn bg-electric-blue flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl text-white font-bold">ios</span>
+</button>
+</div>
+<div class="mt-12 w-full text-center">
+<p class="font-bold text-sm lowercase">
+            new creator? 
+            <button class="underline decoration-4 decoration-hot-pink hover:bg-hot-pink hover:text-white transition-colors px-1 ml-1">start your journey</button>
+</p>
+</div>
+</main>
+<div class="h-8 w-full flex justify-center items-end pb-2">
+<div class="w-32 h-1 bg-black rounded-full"></div>
+</div>
+
+</body></html>

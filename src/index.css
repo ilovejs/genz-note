@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --ion-font-family: 'Space Grotesk', sans-serif;
+  }
+}
+
+/* Retro Palette Utilities - ensuring they work even if tailwind config processing is delayed */
+@layer utilities {
+  .bg-retro-pink {
+    background-color: #ff85c2;
+  }
+
+  .bg-retro-blue {
+    background-color: #54aeff;
+  }
+
+  .bg-retro-green {
+    background-color: #4cd964;
+  }
+
+  .bg-retro-yellow {
+    background-color: #ffcc00;
+  }
+
+  .bg-retro-red {
+    background-color: #ff4b4b;
+  }
+
+  .bg-cream-bg {
+    background-color: #fcfbf7;
+  }
+
+  .border-thick {
+    border-width: 3px;
+  }
+}

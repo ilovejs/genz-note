@@ -1,0 +1,42 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        "neo-yellow": "#FFDE00",
+        "neo-pink": "#FF1493",
+        "neo-blue": "#00C2FF",
+        "neo-lime": "#B8FF00",
+        "neo-orange": "#FF6B00",
+        "neo-purple": "#9D4EDD",
+        "neo-white": "#FFFFFF",
+        // Settings specific colors (Retro Palette)
+        "cream-bg": "#fcfbf7",
+        "retro-blue": "#54aeff",
+        "retro-pink": "#ff85c2",
+        "retro-green": "#4cd964",
+        "retro-yellow": "#ffcc00",
+        "retro-red": "#ff4b4b",
+      },
+      fontFamily: {
+        "sans": ["Space Grotesk", "sans-serif"],
+        "display": ["Space Grotesk", "sans-serif"]
+      },
+      borderWidth: {
+        "3": "3px",
+        "4": "4px",
+      },
+      boxShadow: {
+        "hard": "4px 4px 0px 0px #000000",
+        "hard-lg": "8px 8px 0px 0px #000000",
+        "hard-sm": "2px 2px 0px 0px #000000",
+      }
+    },
+  },
+  plugins: [],
+}

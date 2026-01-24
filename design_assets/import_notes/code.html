@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Import to Library</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "electric-yellow": "#FDFF00",
+                        "hot-pink": "#FF00F5",
+                        "lime-green": "#2BFF00",
+                        "bright-orange": "#FF5C00",
+                        "electric-blue": "#001AFF",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    boxShadow: {
+                        "hard-sm": "4px 4px 0px 0px rgba(0,0,0,1)",
+                        "hard-md": "8px 8px 0px 0px rgba(0,0,0,1)",
+                        "hard-lg": "12px 12px 0px 0px rgba(0,0,0,1)",
+                    },
+                    borderWidth: {
+                        "3": "3px",
+                    }
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply bg-electric-yellow font-display text-black;
+                -webkit-tap-highlight-color: transparent;
+            }
+        }
+        .neo-brutal-input {
+            @apply border-3 border-black bg-white shadow-hard-md p-4;
+        }
+        .neo-brutal-btn {
+            @apply border-3 border-black font-extrabold uppercase transition-transform active:translate-x-1 active:translate-y-1 active:shadow-none;
+        }
+        ::-webkit-scrollbar {
+            width: 0px;
+            background: transparent;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen flex flex-col antialiased">
+<header class="p-6 pt-12">
+<div class="flex items-center gap-2 mb-4">
+<button class="w-10 h-10 border-3 border-black bg-white flex items-center justify-center shadow-hard-sm">
+<span class="material-symbols-outlined font-black">arrow_back</span>
+</button>
+<span class="font-black text-sm uppercase tracking-tighter">iOS Share Extension</span>
+</div>
+<h1 class="text-6xl font-black leading-none tracking-tighter uppercase break-words">
+            IMPORT <br/>TO BRAIN
+        </h1>
+</header>
+<main class="flex-1 px-6 pb-40">
+<div class="mb-10">
+<div class="neo-brutal-input min-h-[160px] relative overflow-hidden">
+<div class="flex items-center gap-2 mb-3 border-b-3 border-black pb-2">
+<span class="material-symbols-outlined text-electric-blue">description</span>
+<span class="font-extrabold uppercase text-xs italic">Shared Content Preview</span>
+</div>
+<p class="text-lg font-bold leading-tight">
+                    "The future of synthetic consciousness isn't about simulating human neurons, but about mapping the semantic relationships of..."
+                </p>
+<div class="absolute bottom-0 right-0 p-2 bg-black text-white text-[10px] font-bold">GEMINI_EXPORT.MD</div>
+</div>
+</div>
+<div class="mb-8">
+<h2 class="text-3xl font-black uppercase mb-4 italic">CATEGORIZE</h2>
+<div class="grid grid-cols-2 gap-4">
+<button class="neo-brutal-btn bg-hot-pink py-4 px-2 text-white shadow-hard-sm text-center">
+                    Research
+                </button>
+<button class="neo-brutal-btn bg-lime-green py-4 px-2 shadow-hard-sm text-center">
+                    Ideas
+                </button>
+<button class="neo-brutal-btn bg-bright-orange py-4 px-2 shadow-hard-sm text-center">
+                    Archive
+                </button>
+<button class="neo-brutal-btn bg-white py-4 px-2 shadow-hard-sm flex items-center justify-center">
+<span class="material-symbols-outlined font-black">add</span>
+</button>
+</div>
+</div>
+<div class="mb-8">
+<h2 class="text-xl font-black uppercase mb-3">TAGS</h2>
+<div class="flex flex-wrap gap-2">
+<span class="neo-brutal-btn bg-white px-3 py-1 text-xs shadow-hard-sm">#AI</span>
+<span class="neo-brutal-btn bg-white px-3 py-1 text-xs shadow-hard-sm">#NEURAL</span>
+<span class="neo-brutal-btn bg-white px-3 py-1 text-xs shadow-hard-sm">#TECH</span>
+<span class="neo-brutal-btn bg-white px-3 py-1 text-xs shadow-hard-sm">#FUTURE</span>
+</div>
+</div>
+<div class="border-3 border-black bg-white p-4 shadow-hard-sm flex items-center justify-between">
+<div>
+<p class="font-black text-lg uppercase leading-none">Auto-Structure</p>
+<p class="font-bold text-xs uppercase opacity-60">Enforce logic with AI</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-14 h-8 bg-black border-2 border-black peer-focus:outline-none rounded-none peer peer-checked:bg-lime-green transition-colors"></div>
+<div class="absolute left-1 top-1 bg-white border-2 border-black w-6 h-6 transition-all peer-checked:translate-x-6"></div>
+</label>
+</div>
+</main>
+<footer class="fixed bottom-0 left-0 right-0 p-6 bg-electric-yellow/90 backdrop-blur-sm">
+<button class="neo-brutal-btn bg-electric-blue w-full h-20 text-white text-3xl shadow-hard-lg active:translate-x-2 active:translate-y-2 active:shadow-none">
+            SAVE &amp; SYNC
+        </button>
+</footer>
+<div class="fixed top-20 right-[-10px] transform rotate-90 origin-right">
+<div class="bg-black text-white px-4 py-1 font-black text-xs uppercase border-l-3 border-b-3 border-black">
+            READY TO SCAN...
+        </div>
+</div>
+
+</body></html>
