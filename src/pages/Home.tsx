@@ -1,6 +1,6 @@
 import React from 'react';
 import { IonContent, IonPage, IonFab, IonFabButton, IonIcon } from '@ionic/react';
-import { add, ellipsisHorizontal, ellipsisVertical } from 'ionicons/icons';
+import { add, ellipsisVertical } from 'ionicons/icons';
 import { Sidebar } from '../components/Sidebar';
 import { DashboardHeader } from '../features/dashboard/DashboardHeader';
 import { SearchInput } from '../features/dashboard/SearchInput';

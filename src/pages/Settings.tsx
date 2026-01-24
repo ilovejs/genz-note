@@ -1,5 +1,5 @@
-import { IonContent, IonHeader, IonPage, IonTitle, IonToolbar, IonIcon, IonButtons, IonButton } from '@ionic/react';
-import { arrowBack, close, sparkles, cloudOutline, cloudUploadOutline, colorPaletteOutline, volumeHighOutline, chevronForward, happyOutline } from 'ionicons/icons';
+import { IonContent, IonHeader, IonPage, IonIcon } from '@ionic/react';
+import { arrowBack, close, sparkles, cloudUploadOutline, volumeHighOutline, chevronForward, happyOutline } from 'ionicons/icons';
 import { useHistory } from 'react-router-dom';
 
 const Settings: React.FC = () => {
