@@ -1,5 +1,5 @@
 import React from 'react';
-import { home, statsChart, list, options } from 'ionicons/icons';
+import { home, statsChart, list, options, folder } from 'ionicons/icons';
 import { NeoButton } from './NeoButton';
 
 import { useHistory } from 'react-router-dom';
@@ -17,9 +17,10 @@ export const Sidebar: React.FC = () => {
             </div>
 
             {/* Nav Items */}
-            <NeoButton variant="icon" icon={home} className="hover:bg-neo-yellow" onClick={() => history.push('/home')} />
+             <NeoButton variant="icon" icon={home} className="hover:bg-neo-yellow" onClick={() => history.push('/home')} />
             <NeoButton variant="icon" icon={statsChart} className="hover:bg-neo-pink" />
             <NeoButton variant="icon" icon={list} className="hover:bg-neo-lime" />
+            <NeoButton variant="icon" icon={folder} className="hover:bg-neo-purple" onClick={() => history.push('/library')} />
 
             <div className="flex-1" />
 

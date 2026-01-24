@@ -28,6 +28,8 @@ export default {
         "lime-green": "#2BFF00",
         "bright-orange": "#FF5C00",
         "electric-blue": "#001AFF",
+        "bright-red": "#FF0000",
+        "electric-purple": "#BF00FF",
       },
       fontFamily: {
         "sans": ["Space Grotesk", "sans-serif"],

@@ -25,6 +25,7 @@ import Home from './pages/Home.tsx';
 import NoteDetails from './pages/NoteDetails';
 import Settings from './pages/Settings';
 import ImportNotes from './pages/ImportNotes';
+import Library from './pages/Library';
 
 setupIonicReact();
 
@@ -41,9 +42,12 @@ const App: React.FC = () => (
         <Route exact path="/settings">
           <Settings />
         </Route>
-        <Route exact path="/import-notes">
-          <ImportNotes />
-        </Route>
+         <Route exact path="/import-notes">
+           <ImportNotes />
+         </Route>
+         <Route exact path="/library">
+           <Library />
+         </Route>
         <Route exact path="/">
           <Redirect to="/home" />
         </Route>
