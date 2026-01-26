@@ -1,200 +1,167 @@
-import React, { useState } from 'react';
-import { IonPage, IonContent } from '@ionic/react';
-import { arrowBack, shareOutline, chevronForward, chevronDown, starOutline, documentTextOutline, playOutline, pauseOutline } from 'ionicons/icons';
+import React from 'react';
+import { IonPage, IonContent, useIonToast } from '@ionic/react';
 import { useHistory } from 'react-router-dom';
+import {
+    arrowBackOutline,
+    shareOutline,
+    copyOutline,
+    caretDownOutline,
+    playOutline,
+    flaskOutline,
+    schoolOutline,
+    addOutline,
+    rocketOutline
+} from 'ionicons/icons';
 import { IonIcon } from '@ionic/react';
-
-interface AccordionSectionProps {
-    title: string;
-    icon: any;
-    bgColor: string;
-    items: string[];
-    isExpanded: boolean;
-    onToggle: () => void;
-}
-
-const AccordionSection: React.FC<AccordionSectionProps> = ({
-    title,
-    icon,
-    bgColor,
-    items,
-    isExpanded,
-    onToggle
-}) => {
-    return (
-        <div className="mb-3">
-            <button
-                onClick={onToggle}
-                className="w-full flex items-center justify-between px-4 py-3 rounded-lg font-semibold text-black transition-all active:scale-[0.98]"
-                style={{ backgroundColor: bgColor }}
-            >
-                <div className="flex items-center gap-2">
-                    <IonIcon icon={icon} className="text-xl" />
-                    <span className="text-base">{title}</span>
-                </div>
-                <IonIcon
-                    icon={isExpanded ? chevronDown : chevronForward}
-                    className={`text-xl transition-transform duration-300 ${isExpanded ? 'rotate-0' : ''}`}
-                />
-            </button>
-
-            {isExpanded && (
-                <div className="mt-2 space-y-2">
-                    {items.map((item, index) => (
-                        <div
-                            key={index}
-                            className="px-4 py-3 rounded-lg bg-white border-2 border-gray-200 transition-all"
-                        >
-                            <p className="text-sm text-gray-800 leading-relaxed">{item}</p>
-                        </div>
-                    ))}
-                </div>
-            )}
-        </div>
-    );
-};
 
 const NoteDetails: React.FC = () => {
     const history = useHistory();
+    const [presentToast] = useIonToast();
 
-    // State
-    const [keyPrinciplesExpanded, setKeyPrinciplesExpanded] = useState(true);
-    const [applicationsExpanded, setApplicationsExpanded] = useState(false);
-    const [isPlaying, setIsPlaying] = useState(false);
-    const [showCopyToast, setShowCopyToast] = useState(false);
+    // Data
+    const summaryText = "Quantum computing leverages quantum mechanics like superposition and entanglement to perform calculations exponentially faster than classical computers.";
 
-    // Mock Data
-    const summaryText = "Quantum computing leverages quantum-mechanical phenomena such as superposition and entanglement to perform computations. Unlike classical bits, quantum bits (qubits) can exist in multiple states simultaneously, enabling exponential parallelism for certain problems.";
-
-    const keyPrinciples = [
-        "Superposition: Qubits can exist in multiple states at once, unlike classical bits that are either 0 or 1.",
-        "Entanglement: Qubits can be correlated with each other in ways that have no classical equivalent.",
-        "Quantum Interference: Probability amplitudes can interfere constructively or destructively.",
-        "Measurement: Observing a quantum system forces it to collapse into a definite state."
+    const principles = [
+        { title: "Superposition", icon: playOutline }, // Using play as placeholder for 'overlay' icon
+        { title: "Entanglement", icon: playOutline },
+        { title: "Qubits", icon: playOutline },
     ];
 
-    const applications = [
-        "Cryptography: Quantum computers could break current encryption methods, leading to post-quantum cryptography.",
-        "Drug Discovery: Simulating molecular interactions at quantum level for pharmaceutical research.",
-        "Optimization: Solving complex optimization problems in logistics, finance, and operations research.",
-        "Machine Learning: Quantum algorithms could speed up certain machine learning tasks significantly."
-    ];
-
-    const handleCopySummary = () => {
+    const copyToClipboard = () => {
         navigator.clipboard.writeText(summaryText);
-        setShowCopyToast(true);
-        setTimeout(() => setShowCopyToast(false), 2000);
-    };
-
-    const handleRegenerate = () => {
-        // TODO: Implement regeneration with Gemini
-        console.log('Regenerating with Gemini...');
+        presentToast({
+            message: 'Summary copied to clipboard!',
+            duration: 2000,
+            position: 'bottom',
+            color: 'dark'
+        });
     };
 
     return (
         <IonPage>
-            <IonContent className="bg-[#F0F2F5]">
-                <div className="min-h-screen bg-[#F0F2F5] pb-8">
-                    {/* Top Navigation Bar */}
-                    <div className="fixed top-0 left-0 right-0 bg-white z-50" style={{ height: '56px' }}>
-                        <div className="flex items-center justify-between px-4 h-full">
+            <IonContent fullscreen className="bg-nb-blue">
+                <div className="min-h-screen bg-nb-blue text-black p-4 pb-8 max-w-md mx-auto font-sans">
+                    {/* Header */}
+                    <header className="mb-6">
+                        <nav className="bg-nb-blue border-2 border-black shadow-hard flex justify-between items-center p-3 h-16">
                             <button
                                 onClick={() => history.goBack()}
-                                className="p-2 -ml-2 rounded-lg hover:bg-gray-100 active:bg-gray-200 transition-colors"
+                                aria-label="Go Back"
+                                className="w-10 h-10 border-2 border-black flex items-center justify-center hover:bg-white/20 transition-colors active:translate-x-[2px] active:translate-y-[2px] active:shadow-none bg-nb-blue"
                             >
-                                <IonIcon icon={arrowBack} className="text-2xl text-black" />
+                                <IonIcon icon={arrowBackOutline} className="w-6 h-6" />
                             </button>
-                            <button className="p-2 -mr-2 rounded-lg hover:bg-gray-100 active:bg-gray-200 transition-colors">
-                                <IonIcon icon={shareOutline} className="text-2xl text-black" />
+
+                            <h1 className="text-lg font-bold uppercase tracking-wide">Note Details</h1>
+
+                            <button
+                                aria-label="Share"
+                                className="w-10 h-10 border-2 border-black flex items-center justify-center hover:bg-white/20 transition-colors active:translate-x-[2px] active:translate-y-[2px] active:shadow-none bg-nb-blue"
+                            >
+                                <IonIcon icon={shareOutline} className="w-6 h-6" />
                             </button>
-                        </div>
-                    </div>
+                        </nav>
+                    </header>
 
                     {/* Main Content */}
-                    <div className="pt-16 px-4 pb-8 max-w-lg mx-auto">
-                        {/* Title Card */}
-                        <div className="bg-white rounded-xl shadow-md p-5 mb-4">
-                            <h1 className="text-xl font-bold text-black leading-tight mb-2">
-                                Quantum Computing Fundamentals
-                            </h1>
-                            <p className="text-sm text-gray-500">Oct 24, 2024 • 12 min read</p>
+                    <main>
+                        {/* Tags */}
+                        <div className="flex gap-3 mb-4">
+                            <span className="inline-block bg-nb-purple px-4 py-1 border-2 border-black rounded-full text-xs font-bold shadow-hard uppercase tracking-tighter">
+                                Productivity
+                            </span>
+                            <span className="inline-block bg-nb-light-blue px-4 py-1 border-2 border-black rounded-full text-xs font-bold shadow-hard uppercase tracking-tighter">
+                                Research
+                            </span>
                         </div>
 
-                        {/* Audio Player Mini */}
-                        <div className="bg-white rounded-xl shadow-md p-4 mb-4">
-                            <div className="flex items-center gap-3">
+                        {/* Title */}
+                        <h2 className="text-4xl leading-tight mb-6 tracking-tight font-black">
+                            Quantum<br />Computing<br />Fundamentals
+                        </h2>
+
+                        {/* AI Summary Card */}
+                        <section className="mb-8">
+                            <div className="bg-nb-green border-2 border-black shadow-hard p-5 transition-transform hover:-translate-y-1">
+                                <div className="flex items-center gap-2 mb-4">
+                                    <IonIcon icon={playOutline} className="w-6 h-6 transform rotate-90" /> {/* Placeholder for triangle */}
+                                    <span className="font-bold text-lg">AI Summary</span>
+                                </div>
+                                <p className="font-semibold text-base leading-relaxed mb-6">
+                                    {summaryText}
+                                </p>
                                 <button
-                                    onClick={() => setIsPlaying(!isPlaying)}
-                                    className="flex-shrink-0 w-12 h-12 rounded-full bg-[#4169E1] flex items-center justify-center text-white hover:bg-[#3150b8] active:scale-95 transition-all"
+                                    onClick={copyToClipboard}
+                                    className="w-full bg-nb-orange border-2 border-black shadow-hard py-3 px-4 flex items-center justify-center gap-2 font-bold active:translate-x-[2px] active:translate-y-[2px] active:shadow-none transition-all"
                                 >
-                                    <IonIcon icon={isPlaying ? pauseOutline : playOutline} className="text-xl" />
+                                    <IonIcon icon={copyOutline} className="w-5 h-5" />
+                                    Copy Summary
                                 </button>
-                                <div className="flex-1">
-                                    <div className="h-1 bg-gray-200 rounded-full overflow-hidden">
-                                        <div
-                                            className="h-full bg-[#4169E1] rounded-full transition-all"
-                                            style={{ width: isPlaying ? '35%' : '0%' }}
-                                        />
+                            </div>
+                        </section>
+
+                        {/* Key Principles */}
+                        <section className="mb-8">
+                            <div className="flex items-center gap-2 mb-4">
+                                <IonIcon icon={playOutline} className="w-6 h-6" /> {/* Placeholder */}
+                                <h3 className="font-bold text-xl">Key Principles</h3>
+                            </div>
+                            <div className="space-y-3">
+                                {principles.map((principle, index) => (
+                                    <div
+                                        key={index}
+                                        className="bg-nb-pink border-2 border-black shadow-hard p-4 flex justify-between items-center cursor-pointer active:translate-x-[2px] active:translate-y-[2px] active:shadow-none transition-all"
+                                    >
+                                        <div className="flex items-center gap-3">
+                                            <IonIcon icon={principle.icon} className="w-6 h-6" />
+                                            <span className="font-bold text-lg">{principle.title}</span>
+                                        </div>
+                                        <IonIcon icon={caretDownOutline} className="w-6 h-6 border-b-2 border-black" />
                                     </div>
-                                    <div className="flex justify-between mt-1 text-xs text-gray-500">
-                                        <span>{isPlaying ? '4:23' : '0:00'}</span>
-                                        <span>12:45</span>
+                                ))}
+                            </div>
+                        </section>
+
+                        {/* Applications Section */}
+                        <section className="mb-10 relative">
+                            <div className="flex items-center gap-2 mb-4">
+                                <IonIcon icon={rocketOutline} className="w-6 h-6" />
+                                <h3 className="font-bold text-xl">Applications</h3>
+                            </div>
+
+                            <div className="relative mb-8">
+                                <div className="bg-nb-yellow border-2 border-black shadow-hard p-5 pb-8 relative z-10">
+                                    <p className="font-semibold text-base leading-relaxed">
+                                        Immediate impact expected in material science for drug discovery and financial risk assessment modeling.
+                                    </p>
+                                </div>
+
+                                {/* Floating Tags Row */}
+                                <div className="flex gap-3 absolute -bottom-5 left-0 w-full px-2 overflow-x-auto pb-2 z-20 no-scrollbar" style={{ scrollbarWidth: 'none' }}>
+                                    <button className="w-10 h-10 flex-shrink-0 bg-nb-blue border-2 border-black shadow-hard rounded-full flex items-center justify-center active:scale-95 transition-transform">
+                                        <IonIcon icon={addOutline} className="w-6 h-6 font-bold" />
+                                    </button>
+
+                                    <div className="bg-[#d8b4fe] border-2 border-black shadow-hard rounded-full px-3 py-2 flex items-center gap-2 flex-shrink-0">
+                                        <IonIcon icon={schoolOutline} className="w-4 h-4" />
+                                        <span className="text-xs font-bold">#learning</span>
+                                    </div>
+
+                                    <div className="bg-[#67e8f9] border-2 border-black shadow-hard rounded-full px-3 py-2 flex items-center gap-2 flex-shrink-0">
+                                        <IonIcon icon={flaskOutline} className="w-4 h-4" />
+                                        <span className="text-xs font-bold">#physics</span>
                                     </div>
                                 </div>
                             </div>
-                        </div>
+                        </section>
 
-                        {/* AI Summary Card */}
-                        <div className="rounded-xl p-4 mb-4" style={{ backgroundColor: '#FFD700' }}>
-                            <h2 className="font-bold text-base mb-3 text-black">AI Summary</h2>
-                            <p className="text-sm leading-relaxed text-black mb-4">
-                                {summaryText}
-                            </p>
-                            <button
-                                onClick={handleCopySummary}
-                                className="w-full py-2.5 px-4 rounded-lg font-bold text-sm text-white transition-all active:scale-[0.98]"
-                                style={{ backgroundColor: '#FFA500' }}
-                            >
-                                Copy Summary
+                        {/* Footer Action */}
+                        <footer className="mt-12 pt-6 pb-6">
+                            <button className="w-full bg-nb-blue border-2 border-black shadow-hard py-4 px-4 font-bold text-lg hover:brightness-110 active:translate-x-[2px] active:translate-y-[2px] active:shadow-none transition-all text-center">
+                                Re-generate with Gemini
                             </button>
-                        </div>
-
-                        {/* Key Principles Section */}
-                        <AccordionSection
-                            title="Key Principles"
-                            icon={starOutline}
-                            bgColor="#FFC0CB"
-                            items={keyPrinciples}
-                            isExpanded={keyPrinciplesExpanded}
-                            onToggle={() => setKeyPrinciplesExpanded(!keyPrinciplesExpanded)}
-                        />
-
-                        {/* Applications Section */}
-                        <AccordionSection
-                            title="Applications"
-                            icon={documentTextOutline}
-                            bgColor="#4169E1"
-                            items={applications}
-                            isExpanded={applicationsExpanded}
-                            onToggle={() => setApplicationsExpanded(!applicationsExpanded)}
-                        />
-
-                        {/* Re-generate Button */}
-                        <button
-                            onClick={handleRegenerate}
-                            className="w-full py-3 px-4 rounded-lg font-bold text-sm text-white transition-all active:scale-[0.98] shadow-md"
-                            style={{ backgroundColor: '#007BFF' }}
-                        >
-                            Re-generate with Gemini
-                        </button>
-                    </div>
-
-                    {/* Toast Notification */}
-                    {showCopyToast && (
-                        <div className="fixed bottom-24 left-1/2 transform -translate-x-1/2 bg-gray-800 text-white px-6 py-3 rounded-full shadow-lg z-50 animate-fade-in">
-                            <p className="text-sm font-medium">Summary copied!</p>
-                        </div>
-                    )}
+                        </footer>
+                    </main>
                 </div>
             </IonContent>
         </IonPage>
@@ -202,3 +169,4 @@ const NoteDetails: React.FC = () => {
 };
 
 export default NoteDetails;
+
