@@ -47,7 +47,22 @@ export default {
         "import-hard-sm": "4px 4px 0px 0px rgba(0,0,0,1)",
         "import-hard-md": "8px 8px 0px 0px rgba(0,0,0,1)",
         "import-hard-lg": "12px 12px 0px 0px rgba(0,0,0,1)",
+        // Neo-Brutalist Login
+        'brutal': '4px 4px 0px 0px rgba(0,0,0,1)',
+        'brutal-lg': '8px 8px 0px 0px rgba(0,0,0,1)',
       }
+    },
+    extend: {
+      colors: {
+        "off-white": "#F0F0F0",
+        "hot-pink": "#FF007A",
+        "vibrant-yellow": "#FFE600",
+        "electric-blue": "#2E5BFF",
+      },
+      fontFamily: {
+        "brutal": ["Archivo Black", "sans-serif"],
+        "grotesk": ["Space Grotesk", "sans-serif"]
+      },
     },
   },
   plugins: [],

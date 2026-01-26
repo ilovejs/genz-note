@@ -4,18 +4,6 @@ import { arrowBack, shareOutline, chevronForward, chevronDown, starOutline, docu
 import { useHistory } from 'react-router-dom';
 import { IonIcon } from '@ionic/react';
 
-interface ActionItem {
-    id: string;
-    text: string;
-    completed: boolean;
-}
-
-interface TranscriptSegment {
-    time: string;
-    speaker: string;
-    text: string;
-}
-
 interface AccordionSectionProps {
     title: string;
     icon: any;

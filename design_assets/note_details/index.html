@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Note Details - Neo-Brutalism</title>
+<!-- Tailwind CSS v3 with plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Custom Tailwind Configuration for Neo-Brutalist Colors and Shadows -->
+<script>tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'nb-blue': '#0066ff',
+            'nb-green': '#CCFF00',
+            'nb-orange': '#FFA500',
+            'nb-pink': '#FF99CC',
+            'nb-yellow': '#FACC15',
+            'nb-purple': '#C084FC',
+            'nb-light-blue': '#67E8F9',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          boxShadow: {
+            'hard': '4px 4px 0px 0px #000000',
+            'hard-sm': '2px 2px 0px 0px #000000',
+          },
+          borderWidth: {
+            '3': '2px',
+          }
+        }
+      }
+    }</script>
+<!-- Google Fonts: Inter for that clean, bold look -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<!-- Custom Styles for specific Neo-Brutalist tweaks -->
+<style data-purpose="neo-brutalist-tweaks">
+    body {
+      background-color: #0066ff;
+      font-family: 'Inter', sans-serif;
+    }
+    .nb-border {
+      border: 2px solid black;
+    }
+    .nb-btn:active {
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0px 0px #000000;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-nb-blue min-h-screen text-black p-4 pb-8 max-w-md mx-auto">
+<!-- BEGIN: MainHeader -->
+<header class="mb-6">
+<!-- The top navigation bar styled as a box -->
+<nav class="bg-nb-blue nb-border shadow-hard flex justify-between items-center p-3 h-16">
+<!-- Back Button -->
+<button aria-label="Go Back" class="w-10 h-10 nb-border flex items-center justify-center hover:bg-white/20 transition-colors">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</button>
+<!-- Title -->
+<h1 class="text-lg font-bold uppercase tracking-wide">Note Details</h1>
+<!-- Share Button -->
+<button aria-label="Share" class="w-10 h-10 nb-border flex items-center justify-center hover:bg-white/20 transition-colors"><svg class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"></path>
+</svg></button>
+</nav>
+</header>
+<!-- END: MainHeader -->
+<!-- BEGIN: Content -->
+<main>
+<!-- Top Tags Section -->
+<div class="flex gap-3 mb-4">
+<span class="inline-block bg-nb-purple px-4 py-1 nb-border rounded-full text-xs font-bold shadow-hard uppercase tracking-tighter">Productivity</span>
+<span class="inline-block bg-nb-light-blue px-4 py-1 nb-border rounded-full text-xs font-bold shadow-hard uppercase tracking-tighter">Research</span>
+</div>
+<!-- Main Title -->
+<h2 class="text-4xl leading-tight mb-6 tracking-tight font-black">
+      Quantum<br/>Computing<br/>Fundamentals
+    </h2>
+<!-- AI Summary Card -->
+<section class="mb-8" data-purpose="ai-summary">
+<div class="bg-nb-green nb-border shadow-hard p-5">
+<!-- Card Header -->
+<div class="flex items-center gap-2 mb-4"><svg class="w-6 h-6" fill="black" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"></path>
+</svg>
+<span class="font-bold text-lg">AI Summary</span></div>
+<!-- Summary Text -->
+<p class="font-semibold text-base leading-relaxed mb-6">
+          Quantum computing leverages quantum mechanics like superposition and entanglement to perform calculations exponentially faster than classical computers.
+        </p>
+<!-- Copy Button -->
+<button class="w-full bg-nb-orange nb-border shadow-hard py-3 px-4 flex items-center justify-center gap-2 font-bold nb-btn"><svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"></path>
+</svg>
+          Copy Summary</button>
+</div>
+</section>
+<!-- Key Principles Section -->
+<section class="mb-8" data-purpose="key-principles">
+<div class="flex items-center gap-2 mb-4"><svg class="w-6 h-6" fill="black" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L2 12l10 10 10-10L12 2z"></path></svg>
+<h3 class="font-bold text-xl">Key Principles</h3></div>
+<!-- List Items -->
+<div class="space-y-3">
+<!-- Item 1 -->
+<div class="bg-nb-pink nb-border shadow-hard p-4 flex justify-between items-center cursor-pointer nb-btn">
+<div class="flex items-center gap-3">
+<svg class="w-6 h-6" fill="black" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+<span class="font-bold text-lg">Superposition</span>
+</div>
+<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="4" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M19.5 8.25l-7.5 7.5-7.5-7.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<!-- Item 2 -->
+<div class="bg-nb-pink nb-border shadow-hard p-4 flex justify-between items-center cursor-pointer nb-btn">
+<div class="flex items-center gap-3">
+<svg class="w-6 h-6" fill="black" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+<span class="font-bold text-lg">Entanglement</span>
+</div>
+<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="4" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M19.5 8.25l-7.5 7.5-7.5-7.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<!-- Item 3 -->
+<div class="bg-nb-pink nb-border shadow-hard p-4 flex justify-between items-center cursor-pointer nb-btn">
+<div class="flex items-center gap-3">
+<svg class="w-6 h-6" fill="black" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+<span class="font-bold text-lg">Qubits</span>
+</div>
+<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="4" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M19.5 8.25l-7.5 7.5-7.5-7.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+</div>
+</section>
+<!-- Applications Section -->
+<section class="mb-10" data-purpose="applications">
+<div class="flex items-center gap-2 mb-4">
+<!-- Rocket Icon -->
+<svg class="w-6 h-6 transform -rotate-45" fill="black" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.5c0 0-2 3.5-2 7.5 0 2.5 1.5 4.5 3.5 5.5 2 1 4 3 5 6.5-2.5-1-4.5-3-5-6.5-0.5-3.5 0.5-12 0.5-12s-1 8.5-1.5 12c-0.5 3.5-2.5 5.5-5 6.5 1-3.5 3-5.5 5-6.5 2-1 3.5-3 3.5-5.5 0-4-2-7.5-2-7.5z"></path></svg>
+<h3 class="font-bold text-xl">Applications</h3>
+</div>
+<div class="relative">
+<!-- Yellow Card Content -->
+<div class="bg-nb-yellow nb-border shadow-hard p-5 pb-8 mb-4">
+<p class="font-semibold text-base leading-relaxed">
+            Immediate impact expected in material science for drug discovery and financial risk assessment modeling.
+           </p>
+</div>
+<!-- Tags Row overlapping the card slightly -->
+<div class="flex gap-3 absolute -bottom-4 left-0 w-full px-2 overflow-x-auto no-scrollbar"><!-- Plus Button -->
+<button class="w-10 h-10 flex-shrink-0 bg-nb-blue nb-border shadow-hard rounded-full flex items-center justify-center nb-btn">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 4.5v15m7.5-7.5h-15" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</button>
+<!-- Tag 1: #learning (Purple Background, Cap Icon) -->
+<div class="bg-[#d8b4fe] nb-border shadow-hard rounded-full px-3 py-2 flex items-center gap-2 flex-shrink-0">
+<svg class="w-4 h-4" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.7 2.805a.75.75 0 01.6 0A60.65 60.65 0 0122.83 8.72a.75.75 0 01-.231 1.337 49.949 49.949 0 00-9.902 3.912l-.003.002-.34.18a.75.75 0 01-.707 0A50.009 50.009 0 007.5 12.174v-.224c0-.131.067-.248.172-.311a54.614 54.614 0 014.653-2.52.75.75 0 00-.65-1.352 56.129 56.129 0 00-4.78 2.589 1.868 1.868 0 00-.926 1.746v6.552a1.866 1.866 0 00.926 1.746 56.132 56.132 0 004.78 2.59.75.75 0 00.65-1.353 54.611 54.611 0 01-4.653-2.52.418.418 0 01-.172-.31v-4.324a48.55 48.55 0 008.435 3.336.75.75 0 00.73-1.311 47.053 47.053 0 01-7.85-3.085l.003-.002a48.508 48.508 0 018.667-3.664A62.24 62.24 0 0122.827 8.72 1.876 1.876 0 0011.7 2.805z"></path>
+</svg>
+<span class="text-xs font-bold">#learning</span>
+</div>
+<!-- Tag 2: #physics (Cyan Background, Flask Icon) -->
+<div class="bg-[#67e8f9] nb-border shadow-hard rounded-full px-3 py-2 flex items-center gap-2 flex-shrink-0">
+<svg class="w-4 h-4" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M10.5 3.798v5.02a3 3 0 01-.879 2.12l-2.377 2.377a2.25 2.25 0 00-.66 1.591v3.455a3 3 0 003 3h4.832a3 3 0 003-3v-3.455a2.25 2.25 0 00-.66-1.591l-2.377-2.377a3 3 0 01-.879-2.12V3.798a3 3 0 00-.33-.236l-1.35-.81a1.5 1.5 0 00-1.542 0l-1.35.81a3 3 0 00-.33.236zm.381.948a1.5 1.5 0 011.238 0l1.35.81a1.5 1.5 0 01.768 1.287v5.02c0 .4.158.782.439 1.064l2.377 2.377a.75.75 0 01.22.53v3.455a1.5 1.5 0 01-1.5 1.5H10.416a1.5 1.5 0 01-1.5-1.5v-3.455a.75.75 0 01.22-.53l2.377-2.377a1.5 1.5 0 01.44-1.064v-5.02a1.5 1.5 0 01.767-1.287l1.35-.81z" fill-rule="evenodd"></path>
+</svg>
+<span class="text-xs font-bold">#physics</span>
+</div></div>
+</div>
+</section>
+<!-- Footer Action -->
+<footer class="mt-8 pt-6">
+<button class="w-full bg-nb-blue nb-border shadow-hard py-4 px-4 font-bold text-lg hover:bg-nb-blue/90 nb-btn text-center">
+        Re-generate with Gemini
+      </button>
+</footer>
+</main>
+<!-- END: Content -->
+</body></html>
