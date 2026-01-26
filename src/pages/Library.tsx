@@ -1,13 +1,15 @@
 import React from 'react';
 import { IonPage, IonContent } from '@ionic/react';
+import { useHistory } from 'react-router-dom';
 import { NeoCard } from '../components/NeoCard';
 
 const Library: React.FC = () => {
+  const history = useHistory();
   return (
     <IonPage className="bg-electric-blue">
       <IonContent>
         <div className="flex items-center p-6 pt-12 pb-4 justify-between">
-          <button className="size-12 items-center justify-center bg-white border-4 border-black shadow-hard cursor-pointer flex">
+          <button onClick={() => history.push('/home')} className="size-12 items-center justify-center bg-white border-4 border-black shadow-hard cursor-pointer flex">
             <span className="material-symbols-outlined !text-4xl">arrow_back</span>
           </button>
           <h1 className="text-3xl font-extrabold uppercase tracking-tighter text-white drop-shadow-[2px_2px_0px_rgba(0,0,0,1)]">
