@@ -1,12 +1,17 @@
 <!DOCTYPE html>
-<html lang="en"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>AI Notes Dashboard - Neo-Brutalist Sidebar</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<script id="tailwind-config">
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>AI Notes Dashboard - Neo-Brutalist Sidebar</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
         tailwind.config = {
             darkMode: "class",
             theme: {
@@ -37,7 +42,7 @@
             },
         }
     </script>
-<style type="text/tailwindcss">
+    <style type="text/tailwindcss">
         body {
             font-family: 'Space Grotesk', sans-serif;
             -webkit-tap-highlight-color: transparent;
@@ -53,217 +58,277 @@
             @apply border-3 border-black shadow-hard rounded-lg transition-transform active:translate-x-[2px] active:translate-y-[2px] active:shadow-none;
         }
     </style>
-<style>
-    body {
-      min-height: max(884px, 100dvh);
-    }
-  </style>
-  </head>
-<body class="bg-neo-yellow text-black h-[100dvh] overflow-hidden flex selection:bg-neo-pink selection:text-white">
-<aside class="w-[88px] bg-neo-blue border-r-4 border-black flex flex-col items-center py-6 gap-6 h-full shrink-0 z-50 overflow-y-auto no-scrollbar">
-<div class="mb-2">
-<div class="size-12 bg-black rounded-full border-4 border-white flex items-center justify-center shadow-hard-sm">
-<span class="text-2xl">⚡</span>
-</div>
-</div>
-<button class="size-14 bg-white border-3 border-black rounded-xl shadow-hard-sm hover:bg-neo-yellow active:translate-x-[2px] active:translate-y-[2px] active:shadow-none transition-all flex items-center justify-center group relative">
-<svg class="w-8 h-8 stroke-black fill-none stroke-[2.5px] stroke-linecap-round stroke-linejoin-round" viewBox="0 0 24 24">
-<circle class="group-hover:fill-neo-yellow transition-colors" cx="12" cy="12" r="9"></circle>
-<path d="M9 10h.01" stroke-width="3.5"></path>
-<path d="M15 10h.01" stroke-width="3.5"></path>
-<path d="M8 15a4 4 0 0 0 8 0"></path>
-</svg>
-</button>
-<button class="size-14 bg-white border-3 border-black rounded-xl shadow-hard-sm hover:bg-neo-pink active:translate-x-[2px] active:translate-y-[2px] active:shadow-none transition-all flex items-center justify-center group">
-<svg class="w-8 h-8 stroke-black fill-none stroke-[2.5px] stroke-linecap-round stroke-linejoin-round" viewBox="0 0 24 24">
-<path d="M15 4l2 2" stroke="transparent"></path>
-<path d="M6 18l8-8"></path>
-<path class="fill-neo-yellow stroke-black" d="M14.5 5.5l3 3L19 7l1.5-3L17 2.5 14.5 5.5z"></path>
-<path d="M4 20l2-2"></path>
-<path class="stroke-black fill-neo-lime scale-75 origin-center" d="M8 4l1 2 2 1-2 1-1 2-1-2-2-1 2-1z"></path>
-</svg>
-</button>
-<button class="size-14 bg-white border-3 border-black rounded-xl shadow-hard-sm hover:bg-neo-lime active:translate-x-[2px] active:translate-y-[2px] active:shadow-none transition-all flex items-center justify-center group">
-<svg class="w-8 h-8 stroke-black fill-none stroke-[2.5px] stroke-linecap-round stroke-linejoin-round" viewBox="0 0 24 24">
-<path class="group-hover:fill-neo-lime transition-colors" d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 2H4a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2z"></path>
-<line x1="2" x2="22" y1="10" y2="10"></line>
-</svg>
-</button>
-<div class="flex-1"></div>
-<button class="size-14 bg-white border-3 border-black rounded-xl shadow-hard-sm hover:bg-neo-purple active:translate-x-[2px] active:translate-y-[2px] active:shadow-none transition-all flex items-center justify-center group mb-4">
-<svg class="w-8 h-8 stroke-black fill-none stroke-[2.5px] stroke-linecap-round stroke-linejoin-round" viewBox="0 0 24 24">
-<path class="fill-neo-yellow" d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"></path>
-<path d="M12 2v3"></path>
-<path d="M12 19v3"></path>
-<path d="M2 12h3"></path>
-<path d="M19 12h3"></path>
-<path d="M4.93 4.93l2.12 2.12"></path>
-<path d="M16.95 16.95l2.12 2.12"></path>
-<path d="M4.93 19.07l2.12-2.12"></path>
-<path d="M16.95 7.05l2.12-2.12"></path>
-</svg>
-</button>
-</aside>
-<main class="flex-1 h-full overflow-y-auto overflow-x-hidden relative no-scrollbar bg-neo-yellow">
-<div class="sticky top-0 z-40 px-4 py-4 bg-neo-yellow/95 backdrop-blur-sm">
-<div class="flex items-center justify-between bg-black text-white p-4 border-4 border-black shadow-hard rounded-xl">
-<div class="flex items-center gap-3">
-<div class="size-12 rounded-full border-2 border-white bg-neo-pink overflow-hidden shrink-0">
-<div class="bg-center bg-no-repeat bg-cover w-full h-full" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBPf_Q53CHRZm6YH_Nxn5BDoR0suxsegvzfP75zQ9WlP-r2ZPhMhJzDNqvKt4a_xzTFvIKCPdgkJcrali1-_LWgaYzt-trgOmOsAstGQIfFQP8x7Om0k2YpRNpVKLbDCRETtnGRqGnBTqOH8v630X_LGCDWRf-0gcmKKAJHU00FhBoB2OiDwaqqAasrgNtBYz1OykEgDgpPVepT3D51ijOK34leb7jNugjzXKZ2dahGf55DDy1zMUegRdbFO-DWItHyJpeAJ7wo7Eo");'></div>
-</div>
-<div>
-<p class="text-xs font-bold uppercase tracking-widest text-neo-yellow">Welcome back</p>
-<h2 class="text-2xl font-black leading-none mt-0.5">Alex's Hub</h2>
-</div>
-</div>
-<button class="size-10 flex items-center justify-center rounded-lg bg-neo-yellow text-black border-2 border-white hover:bg-white transition-colors">
-<span class="material-symbols-outlined font-bold">notifications</span>
-</button>
-</div>
-</div>
-<div class="px-4 py-2">
-<label class="flex flex-col h-14 w-full">
-<div class="flex w-full flex-1 items-stretch bg-white border-3 border-black shadow-hard rounded-lg overflow-hidden group focus-within:ring-2 focus-within:ring-black">
-<div class="text-black flex items-center justify-center pl-4">
-<span class="material-symbols-outlined font-bold">search</span>
-</div>
-<input class="flex w-full min-w-0 flex-1 resize-none overflow-hidden text-black focus:outline-0 border-none bg-transparent h-full placeholder:text-black/50 px-4 pl-2 text-lg font-bold" placeholder="Search notes..."/>
-</div>
-</label>
-</div>
-<div class="px-4 mt-6 mb-6">
-<div class="bg-neo-blue rounded-xl p-5 border-4 border-black shadow-hard relative overflow-hidden transition-transform hover:scale-[1.01]">
-<div class="flex items-center justify-between mb-4 relative z-10">
-<h3 class="text-xl font-black uppercase italic tracking-tighter text-black bg-white inline-block px-2 border-2 border-black -rotate-1">Daily Streak</h3>
-<div class="bg-black text-white px-3 py-1 text-sm font-bold border-2 border-white rounded-md transform rotate-1">
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-neo-yellow text-black h-[100dvh] overflow-hidden flex flex-col selection:bg-neo-pink selection:text-white">
+
+    <main class="flex-1 h-full overflow-y-auto overflow-x-hidden relative no-scrollbar bg-neo-yellow">
+        <div class="sticky top-0 z-40 px-4 py-4 bg-neo-yellow/95 backdrop-blur-sm">
+            <div
+                class="flex items-center justify-between bg-black text-white p-4 border-4 border-black shadow-hard rounded-xl">
+                <div class="flex items-center gap-3">
+                    <div class="size-12 rounded-full border-2 border-white bg-neo-pink overflow-hidden shrink-0">
+                        <div class="bg-center bg-no-repeat bg-cover w-full h-full"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBPf_Q53CHRZm6YH_Nxn5BDoR0suxsegvzfP75zQ9WlP-r2ZPhMhJzDNqvKt4a_xzTFvIKCPdgkJcrali1-_LWgaYzt-trgOmOsAstGQIfFQP8x7Om0k2YpRNpVKLbDCRETtnGRqGnBTqOH8v630X_LGCDWRf-0gcmKKAJHU00FhBoB2OiDwaqqAasrgNtBYz1OykEgDgpPVepT3D51ijOK34leb7jNugjzXKZ2dahGf55DDy1zMUegRdbFO-DWItHyJpeAJ7wo7Eo");'>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="text-xs font-bold uppercase tracking-widest text-neo-yellow">Welcome back</p>
+                        <h2 class="text-2xl font-black leading-none mt-0.5">Alex's Hub</h2>
+                    </div>
+                </div>
+                <button
+                    class="size-10 flex items-center justify-center rounded-lg bg-neo-yellow text-black border-2 border-white hover:bg-white transition-colors">
+                    <span class="material-symbols-outlined font-bold">notifications</span>
+                </button>
+            </div>
+        </div>
+        <div class="px-4 py-2">
+            <label class="flex flex-col h-14 w-full">
+                <div
+                    class="flex w-full flex-1 items-stretch bg-white border-3 border-black shadow-hard rounded-lg overflow-hidden group focus-within:ring-2 focus-within:ring-black">
+                    <div class="text-black flex items-center justify-center pl-4">
+                        <span class="material-symbols-outlined font-bold">search</span>
+                    </div>
+                    <input
+                        class="flex w-full min-w-0 flex-1 resize-none overflow-hidden text-black focus:outline-0 border-none bg-transparent h-full placeholder:text-black/50 px-4 pl-2 text-lg font-bold"
+                        placeholder="Search notes..." />
+                </div>
+            </label>
+        </div>
+        <div class="px-4 mt-6 mb-6">
+            <div
+                class="bg-neo-blue rounded-xl p-5 border-4 border-black shadow-hard relative overflow-hidden transition-transform hover:scale-[1.01]">
+                <div class="flex items-center justify-between mb-4 relative z-10">
+                    <h3
+                        class="text-xl font-black uppercase italic tracking-tighter text-black bg-white inline-block px-2 border-2 border-black -rotate-1">
+                        Daily Streak</h3>
+                    <div
+                        class="bg-black text-white px-3 py-1 text-sm font-bold border-2 border-white rounded-md transform rotate-1">
                         3/7 LIT
                     </div>
-</div>
-<div class="flex justify-between items-center px-1 relative z-10">
-<div class="flex flex-col items-center gap-1">
-<span class="material-symbols-outlined text-4xl text-neo-pink drop-shadow-[2px_2px_0_rgba(0,0,0,1)]" style="font-variation-settings: 'FILL' 1">local_fire_department</span>
-</div>
-<div class="flex flex-col items-center gap-1">
-<span class="material-symbols-outlined text-4xl text-neo-pink drop-shadow-[2px_2px_0_rgba(0,0,0,1)]" style="font-variation-settings: 'FILL' 1">local_fire_department</span>
-</div>
-<div class="flex flex-col items-center gap-1">
-<span class="material-symbols-outlined text-4xl text-neo-pink drop-shadow-[2px_2px_0_rgba(0,0,0,1)]" style="font-variation-settings: 'FILL' 1">local_fire_department</span>
-</div>
-<div class="flex flex-col items-center gap-1">
-<span class="material-symbols-outlined text-4xl text-black" style="font-variation-settings: 'FILL' 0, 'wght' 600">local_fire_department</span>
-</div>
-<div class="flex flex-col items-center gap-1">
-<span class="material-symbols-outlined text-4xl text-black" style="font-variation-settings: 'FILL' 0, 'wght' 600">local_fire_department</span>
-</div>
-<div class="flex flex-col items-center gap-1">
-<span class="material-symbols-outlined text-4xl text-black" style="font-variation-settings: 'FILL' 0, 'wght' 600">local_fire_department</span>
-</div>
-<div class="flex flex-col items-center gap-1">
-<span class="material-symbols-outlined text-4xl text-black" style="font-variation-settings: 'FILL' 0, 'wght' 600">local_fire_department</span>
-</div>
-</div>
-<div class="absolute inset-0 opacity-10 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMSIgY3k9IjEiIHI9IjEiIGZpbGw9IiMwMDAiLz48L3N2Zz4=')]"></div>
-</div>
-</div>
-<div class="mb-8">
-<h3 class="text-black text-2xl font-black tracking-tight px-4 mb-3 uppercase">Categories</h3>
-<div class="flex overflow-x-auto gap-3 px-4 no-scrollbar pb-4">
-<div class="flex flex-col items-center justify-center gap-1 p-3 bg-neo-lime rounded-lg border-3 border-black shadow-hard shrink-0 w-24 h-24 transition-transform active:scale-95 cursor-pointer">
-<span class="material-symbols-outlined text-3xl text-black">work</span>
-<span class="font-bold text-sm text-black uppercase">Work</span>
-</div>
-<div class="flex flex-col items-center justify-center gap-1 p-3 bg-neo-orange rounded-lg border-3 border-black shadow-hard shrink-0 w-24 h-24 transition-transform active:scale-95 cursor-pointer">
-<span class="material-symbols-outlined text-3xl text-black">school</span>
-<span class="font-bold text-sm text-black uppercase">Study</span>
-</div>
-<div class="flex flex-col items-center justify-center gap-1 p-3 bg-neo-purple rounded-lg border-3 border-black shadow-hard shrink-0 w-24 h-24 transition-transform active:scale-95 cursor-pointer">
-<span class="material-symbols-outlined text-3xl text-white">lightbulb</span>
-<span class="font-bold text-sm text-white uppercase">Creative</span>
-</div>
-<div class="flex flex-col items-center justify-center gap-1 p-3 bg-white rounded-lg border-3 border-black shadow-hard shrink-0 w-24 h-24 transition-transform active:scale-95 cursor-pointer">
-<span class="material-symbols-outlined text-3xl text-black">person</span>
-<span class="font-bold text-sm text-black uppercase">Personal</span>
-</div>
-<div class="flex flex-col items-center justify-center gap-1 p-3 bg-neo-pink rounded-lg border-3 border-black shadow-hard shrink-0 w-24 h-24 transition-transform active:scale-95 cursor-pointer">
-<span class="material-symbols-outlined text-3xl text-white">grid_view</span>
-<span class="font-bold text-sm text-white uppercase">More</span>
-</div>
-</div>
-</div>
-<div class="mt-4">
-<div class="flex items-center justify-between px-4 pb-4">
-<h3 class="text-black text-2xl font-black tracking-tight uppercase">Daily Learning</h3>
-<button class="bg-black text-white text-xs font-bold px-3 py-1 border-2 border-black hover:bg-white hover:text-black transition-colors uppercase">Refresh</button>
-</div>
-<div class="flex flex-col gap-6 px-4 pb-32">
-<div class="bg-neo-pink rounded-xl overflow-hidden border-4 border-black shadow-hard-lg hover:shadow-hard transition-shadow">
-<div class="w-full h-48 bg-cover bg-center border-b-4 border-black grayscale contrast-125" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBzf_aaUohRTIq3fmOSG77vM0SMi-VEdcbFAJfKIwJjLMK-SsTR0UY_ZLz25v7uPNVE4SEPjVHlRWhtAHa9Q7MRgFSdGZUJfue5rn9sJQ7P8Nq9bEQDbHFis9H8LC23fEywQw3IA9YG07ixQckUUbhfvH-lhmz-07QtGTYf76mso17jkCDkJ6StKe9z_RiHPzCgy2jFf_TWGgRBYRUszvIWqMVota_jOQVaPDWP4q1ERTR23FEGUnNEHtPYDs9WgHqHY5dctjXlXKg");'>
-<div class="w-full h-full bg-neo-pink/20 mix-blend-multiply"></div>
-</div>
-<div class="p-5">
-<div class="flex items-center justify-between mb-2">
-<span class="bg-black text-white px-2 py-0.5 text-xs font-bold uppercase tracking-widest border border-white">AI Insight</span>
-<span class="text-black text-xs font-bold">2m ago</span>
-</div>
-<h4 class="text-white text-3xl font-black mb-3 leading-tight drop-shadow-md" style="-webkit-text-stroke: 1px black;">Quantum Physics</h4>
-<p class="text-black font-medium text-sm leading-relaxed mb-4 line-clamp-3 bg-white/50 p-2 border-2 border-black rounded-lg">
-                            Deep dive into wave-particle duality and the observer effect. This summary covers the fundamental principles that define our understanding...
+                </div>
+                <div class="flex justify-between items-center px-1 relative z-10">
+                    <div class="flex flex-col items-center gap-1">
+                        <span
+                            class="material-symbols-outlined text-4xl text-neo-pink drop-shadow-[2px_2px_0_rgba(0,0,0,1)]"
+                            style="font-variation-settings: 'FILL' 1">local_fire_department</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-1">
+                        <span
+                            class="material-symbols-outlined text-4xl text-neo-pink drop-shadow-[2px_2px_0_rgba(0,0,0,1)]"
+                            style="font-variation-settings: 'FILL' 1">local_fire_department</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-1">
+                        <span
+                            class="material-symbols-outlined text-4xl text-neo-pink drop-shadow-[2px_2px_0_rgba(0,0,0,1)]"
+                            style="font-variation-settings: 'FILL' 1">local_fire_department</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-1">
+                        <span class="material-symbols-outlined text-4xl text-black"
+                            style="font-variation-settings: 'FILL' 0, 'wght' 600">local_fire_department</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-1">
+                        <span class="material-symbols-outlined text-4xl text-black"
+                            style="font-variation-settings: 'FILL' 0, 'wght' 600">local_fire_department</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-1">
+                        <span class="material-symbols-outlined text-4xl text-black"
+                            style="font-variation-settings: 'FILL' 0, 'wght' 600">local_fire_department</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-1">
+                        <span class="material-symbols-outlined text-4xl text-black"
+                            style="font-variation-settings: 'FILL' 0, 'wght' 600">local_fire_department</span>
+                    </div>
+                </div>
+                <div
+                    class="absolute inset-0 opacity-10 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMSIgY3k9IjEiIHI9IjEiIGZpbGw9IiMwMDAiLz48L3N2Zz4=')]">
+                </div>
+            </div>
+        </div>
+        <div class="mb-8">
+            <h3 class="text-black text-2xl font-black tracking-tight px-4 mb-3 uppercase">Categories</h3>
+            <div class="flex overflow-x-auto gap-3 px-4 no-scrollbar pb-4">
+                <div
+                    class="flex flex-col items-center justify-center gap-1 p-3 bg-neo-lime rounded-lg border-3 border-black shadow-hard shrink-0 w-24 h-24 transition-transform active:scale-95 cursor-pointer">
+                    <span class="material-symbols-outlined text-3xl text-black">work</span>
+                    <span class="font-bold text-sm text-black uppercase">Work</span>
+                </div>
+                <div
+                    class="flex flex-col items-center justify-center gap-1 p-3 bg-neo-orange rounded-lg border-3 border-black shadow-hard shrink-0 w-24 h-24 transition-transform active:scale-95 cursor-pointer">
+                    <span class="material-symbols-outlined text-3xl text-black">school</span>
+                    <span class="font-bold text-sm text-black uppercase">Study</span>
+                </div>
+                <div
+                    class="flex flex-col items-center justify-center gap-1 p-3 bg-neo-purple rounded-lg border-3 border-black shadow-hard shrink-0 w-24 h-24 transition-transform active:scale-95 cursor-pointer">
+                    <span class="material-symbols-outlined text-3xl text-white">lightbulb</span>
+                    <span class="font-bold text-sm text-white uppercase">Creative</span>
+                </div>
+                <div
+                    class="flex flex-col items-center justify-center gap-1 p-3 bg-white rounded-lg border-3 border-black shadow-hard shrink-0 w-24 h-24 transition-transform active:scale-95 cursor-pointer">
+                    <span class="material-symbols-outlined text-3xl text-black">person</span>
+                    <span class="font-bold text-sm text-black uppercase">Personal</span>
+                </div>
+                <div
+                    class="flex flex-col items-center justify-center gap-1 p-3 bg-neo-pink rounded-lg border-3 border-black shadow-hard shrink-0 w-24 h-24 transition-transform active:scale-95 cursor-pointer">
+                    <span class="material-symbols-outlined text-3xl text-white">grid_view</span>
+                    <span class="font-bold text-sm text-white uppercase">More</span>
+                </div>
+            </div>
+        </div>
+        <div class="mt-4">
+            <div class="flex items-center justify-between px-4 pb-4">
+                <h3 class="text-black text-2xl font-black tracking-tight uppercase">Daily Learning</h3>
+                <button
+                    class="bg-black text-white text-xs font-bold px-3 py-1 border-2 border-black hover:bg-white hover:text-black transition-colors uppercase">Refresh</button>
+            </div>
+            <div class="flex flex-col gap-6 px-4 pb-32">
+                <div
+                    class="bg-neo-pink rounded-xl overflow-hidden border-4 border-black shadow-hard-lg hover:shadow-hard transition-shadow">
+                    <div class="w-full h-48 bg-cover bg-center border-b-4 border-black grayscale contrast-125"
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBzf_aaUohRTIq3fmOSG77vM0SMi-VEdcbFAJfKIwJjLMK-SsTR0UY_ZLz25v7uPNVE4SEPjVHlRWhtAHa9Q7MRgFSdGZUJfue5rn9sJQ7P8Nq9bEQDbHFis9H8LC23fEywQw3IA9YG07ixQckUUbhfvH-lhmz-07QtGTYf76mso17jkCDkJ6StKe9z_RiHPzCgy2jFf_TWGgRBYRUszvIWqMVota_jOQVaPDWP4q1ERTR23FEGUnNEHtPYDs9WgHqHY5dctjXlXKg");'>
+                        <div class="w-full h-full bg-neo-pink/20 mix-blend-multiply"></div>
+                    </div>
+                    <div class="p-5">
+                        <div class="flex items-center justify-between mb-2">
+                            <span
+                                class="bg-black text-white px-2 py-0.5 text-xs font-bold uppercase tracking-widest border border-white">AI
+                                Insight</span>
+                            <span class="text-black text-xs font-bold">2m ago</span>
+                        </div>
+                        <h4 class="text-white text-3xl font-black mb-3 leading-tight drop-shadow-md"
+                            style="-webkit-text-stroke: 1px black;">Quantum Physics</h4>
+                        <p
+                            class="text-black font-medium text-sm leading-relaxed mb-4 line-clamp-3 bg-white/50 p-2 border-2 border-black rounded-lg">
+                            Deep dive into wave-particle duality and the observer effect. This summary covers the
+                            fundamental principles that define our understanding...
                         </p>
-<div class="flex items-center justify-between mt-4">
-<div class="flex gap-2">
-<span class="text-xs font-black text-black">#PHYSICS</span>
-<span class="text-xs font-black text-black">#SCIENCE</span>
-</div>
-<button class="bg-white text-black border-2 border-black px-4 py-2 rounded-lg text-sm font-bold hover:bg-black hover:text-white transition-colors shadow-hard-sm">READ</button>
-</div>
-</div>
-</div>
-<div class="bg-neo-blue rounded-xl overflow-hidden border-4 border-black shadow-hard-lg hover:shadow-hard transition-shadow">
-<div class="w-full h-48 bg-cover bg-center border-b-4 border-black grayscale contrast-125" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCkqtW9YxKGjuitq9b7QPSE8LcLFJDK4oBghR5tFZbnN7RqMcN4LEUdT_bzgOlwo91sZrqkz5GDVD_HScqCNLW9JaUvyfm7-xi048LgXEOwMp_Uk7O_PVFR6ZtjJkSoW2RgwNqZregI3BjvGQ8xxQCJcmyfvU_hrlngrBo-8p7HR8zPE7Ilp9EI4t6CIurmjK1kXsA6_k6taBve_tChre9889j2ZiJLeGkccyTgkfaXaXP9Q6N8wAJW6AIGrOOnQBGxgiiB9KugDFw");'>
-<div class="w-full h-full bg-neo-blue/20 mix-blend-multiply"></div>
-</div>
-<div class="p-5">
-<div class="flex items-center justify-between mb-2">
-<span class="bg-black text-white px-2 py-0.5 text-xs font-bold uppercase tracking-widest border border-white">Strategy</span>
-<span class="text-black text-xs font-bold">1h ago</span>
-</div>
-<h4 class="text-black text-3xl font-black mb-3 leading-tight">Project Alpha</h4>
-<p class="text-black font-medium text-sm leading-relaxed mb-4 line-clamp-3 bg-white/50 p-2 border-2 border-black rounded-lg">
-                            Key performance indicators and roadmap for the upcoming quarter. Strategic alignment with global goals...
+                        <div class="flex items-center justify-between mt-4">
+                            <div class="flex gap-2">
+                                <span class="text-xs font-black text-black">#PHYSICS</span>
+                                <span class="text-xs font-black text-black">#SCIENCE</span>
+                            </div>
+                            <button
+                                class="bg-white text-black border-2 border-black px-4 py-2 rounded-lg text-sm font-bold hover:bg-black hover:text-white transition-colors shadow-hard-sm">READ</button>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="bg-neo-blue rounded-xl overflow-hidden border-4 border-black shadow-hard-lg hover:shadow-hard transition-shadow">
+                    <div class="w-full h-48 bg-cover bg-center border-b-4 border-black grayscale contrast-125"
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCkqtW9YxKGjuitq9b7QPSE8LcLFJDK4oBghR5tFZbnN7RqMcN4LEUdT_bzgOlwo91sZrqkz5GDVD_HScqCNLW9JaUvyfm7-xi048LgXEOwMp_Uk7O_PVFR6ZtjJkSoW2RgwNqZregI3BjvGQ8xxQCJcmyfvU_hrlngrBo-8p7HR8zPE7Ilp9EI4t6CIurmjK1kXsA6_k6taBve_tChre9889j2ZiJLeGkccyTgkfaXaXP9Q6N8wAJW6AIGrOOnQBGxgiiB9KugDFw");'>
+                        <div class="w-full h-full bg-neo-blue/20 mix-blend-multiply"></div>
+                    </div>
+                    <div class="p-5">
+                        <div class="flex items-center justify-between mb-2">
+                            <span
+                                class="bg-black text-white px-2 py-0.5 text-xs font-bold uppercase tracking-widest border border-white">Strategy</span>
+                            <span class="text-black text-xs font-bold">1h ago</span>
+                        </div>
+                        <h4 class="text-black text-3xl font-black mb-3 leading-tight">Project Alpha</h4>
+                        <p
+                            class="text-black font-medium text-sm leading-relaxed mb-4 line-clamp-3 bg-white/50 p-2 border-2 border-black rounded-lg">
+                            Key performance indicators and roadmap for the upcoming quarter. Strategic alignment with
+                            global goals...
                         </p>
-<div class="flex items-center justify-between mt-4">
-<div class="flex gap-2">
-<span class="text-xs font-black text-black">#WORK</span>
-<span class="text-xs font-black text-black">#ROADMAP</span>
-</div>
-<button class="bg-black text-white border-2 border-transparent px-4 py-2 rounded-lg text-sm font-bold hover:bg-white hover:text-black hover:border-black transition-colors shadow-hard-sm">READ</button>
-</div>
-</div>
-</div>
-<div class="mt-4 mb-8">
-<h3 class="text-black text-2xl font-black tracking-tight mb-3 uppercase">Quick Tags</h3>
-<div class="flex overflow-x-auto gap-2 no-scrollbar">
-<div class="px-4 py-2 bg-white border-2 border-black shadow-hard-sm rounded-none flex items-center gap-1 shrink-0 hover:bg-neo-yellow transition-colors cursor-pointer">
-<span class="text-black text-sm font-bold uppercase">#research</span>
-</div>
-<div class="px-4 py-2 bg-white border-2 border-black shadow-hard-sm rounded-none flex items-center gap-1 shrink-0 hover:bg-neo-yellow transition-colors cursor-pointer">
-<span class="text-black text-sm font-bold uppercase">#ideas</span>
-</div>
-<div class="px-4 py-2 bg-white border-2 border-black shadow-hard-sm rounded-none flex items-center gap-1 shrink-0 hover:bg-neo-yellow transition-colors cursor-pointer">
-<span class="text-black text-sm font-bold uppercase">#todo</span>
-</div>
-<div class="px-4 py-2 bg-white border-2 border-black shadow-hard-sm rounded-none flex items-center gap-1 shrink-0 hover:bg-neo-yellow transition-colors cursor-pointer">
-<span class="text-black text-sm font-bold uppercase">#drafts</span>
-</div>
-</div>
-</div>
-</div>
-</div>
-</main>
-<div class="fixed bottom-8 right-6 z-50">
-<button class="bg-neo-lime text-black border-4 border-black w-16 h-16 rounded-xl flex items-center justify-center shadow-hard-lg transition-transform active:translate-y-1 active:translate-x-1 active:shadow-none hover:rotate-6">
-<span class="material-symbols-outlined text-4xl font-bold">add</span>
-</button>
-</div>
+                        <div class="flex items-center justify-between mt-4">
+                            <div class="flex gap-2">
+                                <span class="text-xs font-black text-black">#WORK</span>
+                                <span class="text-xs font-black text-black">#ROADMAP</span>
+                            </div>
+                            <button
+                                class="bg-black text-white border-2 border-transparent px-4 py-2 rounded-lg text-sm font-bold hover:bg-white hover:text-black hover:border-black transition-colors shadow-hard-sm">READ</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-4 mb-8">
+                    <h3 class="text-black text-2xl font-black tracking-tight mb-3 uppercase">Quick Tags</h3>
+                    <div class="flex overflow-x-auto gap-2 no-scrollbar">
+                        <div
+                            class="px-4 py-2 bg-white border-2 border-black shadow-hard-sm rounded-none flex items-center gap-1 shrink-0 hover:bg-neo-yellow transition-colors cursor-pointer">
+                            <span class="text-black text-sm font-bold uppercase">#research</span>
+                        </div>
+                        <div
+                            class="px-4 py-2 bg-white border-2 border-black shadow-hard-sm rounded-none flex items-center gap-1 shrink-0 hover:bg-neo-yellow transition-colors cursor-pointer">
+                            <span class="text-black text-sm font-bold uppercase">#ideas</span>
+                        </div>
+                        <div
+                            class="px-4 py-2 bg-white border-2 border-black shadow-hard-sm rounded-none flex items-center gap-1 shrink-0 hover:bg-neo-yellow transition-colors cursor-pointer">
+                            <span class="text-black text-sm font-bold uppercase">#todo</span>
+                        </div>
+                        <div
+                            class="px-4 py-2 bg-white border-2 border-black shadow-hard-sm rounded-none flex items-center gap-1 shrink-0 hover:bg-neo-yellow transition-colors cursor-pointer">
+                            <span class="text-black text-sm font-bold uppercase">#drafts</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <div class="fixed bottom-32 left-6 z-50">
+        <button
+            class="bg-neo-lime text-black border-4 border-black w-16 h-16 rounded-xl flex items-center justify-center shadow-hard-lg transition-transform active:translate-y-1 active:translate-x-1 active:shadow-none hover:rotate-6">
+            <span class="material-symbols-outlined text-4xl font-bold">add</span>
+        </button>
+    </div>
 
-</body></html>
+    <nav class="w-full bg-neo-blue border-t-4 border-black flex items-center justify-around py-4 z-40 shrink-0 pb-safe">
+        <button
+            class="size-14 bg-white border-3 border-black rounded-xl shadow-hard-sm hover:bg-neo-yellow active:translate-x-[2px] active:translate-y-[2px] active:shadow-none transition-all flex items-center justify-center group relative">
+            <svg class="w-8 h-8 stroke-black fill-none stroke-[2.5px] stroke-linecap-round stroke-linejoin-round"
+                viewBox="0 0 24 24">
+                <circle class="group-hover:fill-neo-yellow transition-colors" cx="12" cy="12" r="9"></circle>
+                <path d="M9 10h.01" stroke-width="3.5"></path>
+                <path d="M15 10h.01" stroke-width="3.5"></path>
+                <path d="M8 15a4 4 0 0 0 8 0"></path>
+            </svg>
+        </button>
+        <button
+            class="size-14 bg-white border-3 border-black rounded-xl shadow-hard-sm hover:bg-neo-pink active:translate-x-[2px] active:translate-y-[2px] active:shadow-none transition-all flex items-center justify-center group">
+            <svg class="w-8 h-8 stroke-black fill-none stroke-[2.5px] stroke-linecap-round stroke-linejoin-round"
+                viewBox="0 0 24 24">
+                <path d="M15 4l2 2" stroke="transparent"></path>
+                <path d="M6 18l8-8"></path>
+                <path class="fill-neo-yellow stroke-black" d="M14.5 5.5l3 3L19 7l1.5-3L17 2.5 14.5 5.5z"></path>
+                <path d="M4 20l2-2"></path>
+                <path class="stroke-black fill-neo-lime scale-75 origin-center" d="M8 4l1 2 2 1-2 1-1 2-1-2-2-1 2-1z">
+                </path>
+            </svg>
+        </button>
+        <div class="w-10"></div> <!-- Open slot for balance or visual separation -->
+        <button
+            class="size-14 bg-white border-3 border-black rounded-xl shadow-hard-sm hover:bg-neo-lime active:translate-x-[2px] active:translate-y-[2px] active:shadow-none transition-all flex items-center justify-center group">
+            <svg class="w-8 h-8 stroke-black fill-none stroke-[2.5px] stroke-linecap-round stroke-linejoin-round"
+                viewBox="0 0 24 24">
+                <path class="group-hover:fill-neo-lime transition-colors"
+                    d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 2H4a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2z">
+                </path>
+                <line x1="2" x2="22" y1="10" y2="10"></line>
+            </svg>
+        </button>
+        <button
+            class="size-14 bg-white border-3 border-black rounded-xl shadow-hard-sm hover:bg-neo-purple active:translate-x-[2px] active:translate-y-[2px] active:shadow-none transition-all flex items-center justify-center group">
+            <svg class="w-8 h-8 stroke-black fill-none stroke-[2.5px] stroke-linecap-round stroke-linejoin-round"
+                viewBox="0 0 24 24">
+                <path class="fill-neo-yellow" d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"></path>
+                <path d="M12 2v3"></path>
+                <path d="M12 19v3"></path>
+                <path d="M2 12h3"></path>
+                <path d="M19 12h3"></path>
+                <path d="M4.93 4.93l2.12 2.12"></path>
+                <path d="M16.95 16.95l2.12 2.12"></path>
+                <path d="M4.93 19.07l2.12-2.12"></path>
+                <path d="M16.95 7.05l2.12-2.12"></path>
+            </svg>
+        </button>
+    </nav>
+
+</body>
+
+</html>
